@@ -12,7 +12,7 @@ backgroundBorderWidth=1
 for sid in V E T O D; do
   case "$sid" in
     V)
-      icon="󰖟"          # Vivaldi browser
+      icon=""          # Vivaldi browser
       iconColor="$RED"
       ;;
     E)
@@ -21,15 +21,15 @@ for sid in V E T O D; do
       ;;
     T)
       icon="󰊻"          # Microsoft Teams
-      iconColor="$BLUE"
+      iconColor="$LAVENDER"
       ;;
     O)
       icon="󰴢"          # Outlook
-      iconColor="$ORANGE"
+      iconColor="$BLUE"
       ;;
     D)
-      icon="󰴢"          # Docker
-      iconColor="$CYAN"
+      icon=""          # Docker
+      iconColor="$BLUE"
       ;;
   esac
 
